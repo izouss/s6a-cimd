@@ -2,7 +2,7 @@
   "client_id": "https://cdn.jsdelivr.net/gh/izouss/s6a-cimd@main/client-metadata.json",
   "client_name": "s6a CIMD test client",
   "client_uri": "https://example.com/s6a",
-  "redirect_uris": ["https://example.com/s6a/callback"],
+  "redirect_uris": ["https://example.com/s6a/callback", "http://localhost:8080/cb", "http://127.0.0.1:8080/cb", "https://example.com/s6a/callback2"],
   "grant_types": ["authorization_code"],
   "response_types": ["code"],
   "token_endpoint_auth_method": "none",
